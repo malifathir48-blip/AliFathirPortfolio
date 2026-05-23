@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of M. Ali Fathir - MEP Engineer, BIM Modeler, and Freelance Designer.">
+  
+  <title>M. Ali Fathir | Portfolio</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2=family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FAVICON -->
+  <link rel="icon" sizes="32x32" href="logo.png">
+  <link rel="icon" sizes="16x16" href="logo.png">
+</head>
+
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <img src="logo.png" alt="Logo">
+  </div>
+
+  <!-- HEADER -->
+  <header id="header">
+    <div class="menu-btn" id="menuBtn">☰</div>
+    <div class="logo" id="logoBtn">
+      <img src="logo.png" alt="Logo">
+    </div>
+    <nav id="mobileNav">
+      <ul>
+        <li><a href="#home">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <a href="cv-m-ali-fathir.pdf" download class="cv-btn">
+    Download CV
+      </ul>
+      
+  </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-image">
+        <img src="profile.jpeg" alt="Ali Fathir">
+      </div>
+
+      <div class="hero-text">
+        <div class="hero-tag">
+          MEP Designer • BIM Modeler • Drafter
+        </div>
+
+        <h1>M. ALI FATHIR</h1>
+        <h2 id="typing"></h2>
+
+        <p>
+          "I am a BIM Modeler and MEP Specialist with over 3 years of experience
+           delivering BIM and engineering solutions for the construction industry. 
+           Skilled in BIM modeling, MEP layout development, shop drawings, as-built drawings, 
+           and HVAC, Electrical, Plumbing, and Fire Protection systems using AutoCAD and Revit MEP workflows."
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="primary-btn">View Projects</a>
+          <a href="freelance.html" class="secondary-btn">Engineering support</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/m-ali-fathir" target="_blank">LinkedIn</a>
+          <a href="https://www.instagram.com/octa_aion" target="_blank">Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-section">
+      <div class="stat-card"><h3>3+</h3><p>Years Experience</p></div>
+      <div class="stat-card"><h3>7+</h3><p>Projects Completed</p></div>
+      <div class="stat-card"><h3>4+</h3><p>Software Expertise</p></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+
+      <div class="section-header">
+        <div class="title">Featured Projects</div>
+        <p class="section-subtitle">
+          Selected professional projects in BIM and MEP engineering.
+        </p>
+      </div>
+
+      <!-- 🔥 NAV BUTTONS (BARU) -->
+      <div class="project-nav">
+        <button onclick="scrollToProject('hotel')">Hotel</button>
+        <button onclick="scrollToProject('mall')">Mall</button>
+        <button onclick="scrollToProject('resto')">Restaurant</button>
+        <button onclick="scrollToProject('villa')">Villa</button>
+        <button onclick="scrollToProject('rockbar')">RockBar</button>
+      </div>
+
+      <div class="carousel-wrapper">
+        <button class="arrow left" id="leftBtn">‹</button>
+
+        <div class="carousel" id="carousel">
+
+          <div class="card" data-project="hotel">
+            <img src="hotel.jpeg" alt="Chedi Resort">
+            <div class="card-body">
+              <div class="card-category">Hospitality Project</div>
+              <div class="card-text">5-Star Luxury Resort - Belitung</div>
+              <a class="see-more" href="project.html?project=hotel">See More →</a>
+            </div>
+          </div>
+
+          <div class="card" data-project="mall">
+            <img src="mall.jpeg" alt="Citimall Tuban">
+            <div class="card-body">
+              <div class="card-category">Retail Project</div>
+              <div class="card-text">Shopping Mall Project - Tuban</div>
+              <a class="see-more" href="mall.html">See More →</a>
+            </div>
+          </div>
+
+          <div class="card" data-project="resto">
+            <img src="resto.jpeg" alt="Restaurant Project">
+            <div class="card-body">
+              <div class="card-category">Restaurant Project</div>
+              <div class="card-text">Resto Project - Belitung</div>
+              <a class="see-more" href="resto.html">See More →</a>
+            </div>
+          </div>
+
+          <div class="card" data-project="villa">
+            <img src="villa.jpeg" alt="Villa Project">
+            <div class="card-body">
+              <div class="card-category">Residential Project</div>
+              <div class="card-text">Villa Project - Belitung</div>
+              <a class="see-more" href="villa.html">See More →</a>
+            </div>
+          </div>
+
+          <div class="card" data-project="rockbar">
+            <img src="rockbar.jpeg" alt="RockBar Project">
+            <div class="card-body">
+              <div class="card-category">Entertainment Project</div>
+              <div class="card-text">RockBar Project - Belitung</div>
+              <a class="see-more" href="rockbar.html">See More →</a>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="arrow right" id="rightBtn">›</button>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section id="quote">
+      <div class="quote-box">
+        <p class="quote-text">
+          “Uniting engineering precision with digital innovation
+          to build a smarter future for construction.”
+        </p>
+        <div class="quote-author">
+          — M. Ali Fathir, MEP Engineer & BIM Modeler
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="contact-wrapper">
+        <div class="contact-frame">
+          <div class="title">Let's Build Together</div>
+
+          <div class="contact-list">
+            <div>Name: M. Ali Fathir</div>
+            <div>Email: malifathir48@gmail.com</div>
+            <div>WhatsApp: +62 831 3446 1161</div>
+            <div>LinkedIn: linkedin.com/in/m-ali-fathir</div>
+          </div>
+
+          <a href="https://wa.me/6283134461161?text=Hello%20Ali%2C%20I%20would%20like%20to%20discuss%20a%20project%20and%20collaboration%20opportunity."
+             target="_blank" class="contact-btn">
+            Contact for Collaboration
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-note">
+      Built from scratch using HTML, CSS, and JavaScript
+      to combine engineering precision with modern web development.
+               © 2026 M.Ali Fathir. All Rights Reserved.
+                   Unauthorized copying prohibited.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
